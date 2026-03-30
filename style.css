@@ -1,0 +1,30 @@
+body{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+div{
+    border-radius: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0,0, 0.4) ;
+    align-items: center;
+    width: 300px;
+    padding: 30px;
+    padding: 1px solid #ffffff40;
+  max-width: 400px;
+  flex-direction: column;
+  justify-content: center;
+  background-position:center ;
+}
+button:hover{
+    /* transform: translateY(-1.2rem); */
+    /* background: linear-gradient(to left #333c33); */
+    padding: 8px 25px;
+    font-size: 12px;
+    align-items: center;
+}
+p{
+    font-weight: 900;
+}
+h2{
+    color: rebeccapurple;
+}
